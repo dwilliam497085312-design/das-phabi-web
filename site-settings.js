@@ -10,7 +10,7 @@ export const SITE_SETTINGS = {
   // Example (GitHub Releases):
   //   "https://github.com/dwilliam497085312-design/das-phabi-web/releases/download/v28/das-phabi.apk"
   // Leave it empty ("") and the website says "The Android app download is coming soon."
-  androidDownloadLink: "",
+  androidDownloadLink: "https://github.com/dwilliam497085312-design/das-phabi-web/releases/download/v28/das-phabi.apk",
 
   // The app version shown next to the button, for example "v28". Can be empty.
   androidVersion: "v28",
