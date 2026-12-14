@@ -465,7 +465,7 @@ function downloadHtml() {
     <p class="sub">The same game as this website: offline play, rooms with friends, chat, voice and card designs. Web and app players play together in the same rooms.</p>
     ${iPhone ? '<div class="panel"><b class="gold">On iPhone or iPad</b><p class="small">The app is only for Android. On iPhone, play right here in Safari. Tip: tap Share, then <b>Add to Home Screen</b>, to open Das Phabi like an app.</p></div>' : ""}
     ${usable
-      ? `<a class="btn primary big" href="${esc(link)}" target="_blank" rel="noopener">Download for Android</a>${info ? `<p class="small muted">${info}</p>` : ""}`
+      ? `<a class="btn primary big" href="${esc(link)}" rel="noopener">Download for Android</a>${info ? `<p class="small muted">${info}</p>` : ""}`
       : '<div class="panel"><p>The Android app download is coming soon.</p></div>'}
     <div class="panel left">
       <b class="gold">How to install</b>
