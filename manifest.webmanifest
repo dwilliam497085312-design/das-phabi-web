@@ -1,0 +1,11 @@
+{
+  "name": "Das Phabi",
+  "short_name": "Das Phabi",
+  "description": "The card game of tens and power suits.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#03150F",
+  "theme_color": "#03150F",
+  "icons": [{ "src": "assets/icon.png", "sizes": "192x192", "type": "image/png", "purpose": "any" }]
+}
